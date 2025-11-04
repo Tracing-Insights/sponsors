@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "generatedAt": "2025-11-04T18:23:46.503Z",
+  "gitSha": "7053e26",
+  "leaderboards": {
+    "overall": [
+      {
+        "rank": 1,
+        "id": "MTD24",
+        "displayName": "MTD24",
+        "isAnonymous": false,
+        "anonAlias": null,
+        "avatarUrl": "https://avatars.githubusercontent.com/u/135336913?v=4",
+        "profileUrl": "https://github.com/MTD24",
+        "tiers": [
+          "$100 one time"
+        ],
+        "lifetimeTotalUsd": 100,
+        "currencyTotals": {
+          "USD": 100
+        },
+        "contributionsCount": 1,
+        "firstContributionAt": "2023-06-02T12:29:41Z",
+        "lastContributionAt": "2023-06-02T12:29:41Z",
+        "isActive": false
+      },
+      {
+        "rank": 2,
+        "id": "Matt",
+        "displayName": "Matt Dallyn",
+        "isAnonymous": false,
+        "anonAlias": null,
+        "avatarUrl": "https://c8.patreon.com/4/200/41748813/M",
+        "profileUrl": "https://www.patreon.com/user?u=41748813",
+        "tiers": [
+          "Patreon"
+        ],
+        "lifetimeTotalUsd": 0,
+        "currencyTotals": {
+          "USD": 0
+        },
+        "contributionsCount": 1,
+        "firstContributionAt": "2023-03-23T14:50:38.784+00:00",
+        "lastContributionAt": "2023-03-23T14:50:38.784+00:00",
+        "isActive": false
+      },
+      {
+        "rank": 3,
+        "id": "Lights",
+        "displayName": "Lights Out",
+        "isAnonymous": false,
+        "anonAlias": null,
+        "avatarUrl": "https://c8.patreon.com/4/200/71606785/L",
+        "profileUrl": "https://www.patreon.com/LightsOutF1Bets",
+        "tiers": [
+          "Patreon"
+        ],
+        "lifetimeTotalUsd": 0,
+        "currencyTotals": {
+          "USD": 0
+        },
+        "contributionsCount": 1,
+        "firstContributionAt": "2023-03-25T15:07:17.417+00:00",
+        "lastContributionAt": "2023-03-25T15:07:17.417+00:00",
+        "isActive": false
+      },
+      {
+        "rank": 4,
+        "id": "SportingLife",
+        "displayName": "SportingLife 63.5",
+        "isAnonymous": false,
+        "anonAlias": null,
+        "avatarUrl": "https://c10.patreonusercontent.com/4/patreon-media/p/user/145497012/a379c1da499944999578e5759b5180b1/eyJ3IjoyMDB9/2.png?token-hash=x1V3zyGJC5CBnAdIvK7S5odxWSPFxq3oueiPOjDPsb4%3D",
+        "profileUrl": "https://www.patreon.com/user?u=145497012",
+        "tiers": [
+          "Patreon"
+        ],
+        "lifetimeTotalUsd": 0,
+        "currencyTotals": {
+          "USD": 0
+        },
+        "contributionsCount": 1,
+        "firstContributionAt": "2025-04-21T20:50:50.035+00:00",
+        "lastContributionAt": "2025-04-21T20:50:50.035+00:00",
+        "isActive": false
+      }
+    ],
+    "ytd": [
+      {
+        "rank": 1,
+        "id": "MTD24",
+        "displayName": "MTD24",
+        "isAnonymous": false,
+        "anonAlias": null,
+        "avatarUrl": "https://avatars.githubusercontent.com/u/135336913?v=4",
+        "profileUrl": "https://github.com/MTD24",
+        "tiers": [
+          "$100 one time"
+        ],
+        "lifetimeTotalUsd": 100,
+        "currencyTotals": {
+          "USD": 100
+        },
+        "contributionsCount": 1,
+        "firstContributionAt": "2023-06-02T12:29:41Z",
+        "lastContributionAt": "2023-06-02T12:29:41Z",
+        "isActive": false,
+        "periodTotal": 100
+      },
+      {
+        "rank": 2,
+        "id": "Matt",
+        "displayName": "Matt Dallyn",
+        "isAnonymous": false,
+        "anonAlias": null,
+        "avatarUrl": "https://c8.patreon.com/4/200/41748813/M",
+        "profileUrl": "https://www.patreon.com/user?u=41748813",
+        "tiers": [
+          "Patreon"
+        ],
+        "lifetimeTotalUsd": 0,
+        "currencyTotals": {
+          "USD": 0
+        },
+        "contributionsCount": 1,
+        "firstContributionAt": "2023-03-23T14:50:38.784+00:00",
+        "lastContributionAt": "2023-03-23T14:50:38.784+00:00",
+        "isActive": false,
+        "periodTotal": 0
+      },
+      {
+        "rank": 3,
+        "id": "Lights",
+        "displayName": "Lights Out",
+        "isAnonymous": false,
+        "anonAlias": null,
+        "avatarUrl": "https://c8.patreon.com/4/200/71606785/L",
+        "profileUrl": "https://www.patreon.com/LightsOutF1Bets",
+        "tiers": [
+          "Patreon"
+        ],
+        "lifetimeTotalUsd": 0,
+        "currencyTotals": {
+          "USD": 0
+        },
+        "contributionsCount": 1,
+        "firstContributionAt": "2023-03-25T15:07:17.417+00:00",
+        "lastContributionAt": "2023-03-25T15:07:17.417+00:00",
+        "isActive": false,
+        "periodTotal": 0
+      },
+      {
+        "rank": 4,
+        "id": "SportingLife",
+        "displayName": "SportingLife 63.5",
+        "isAnonymous": false,
+        "anonAlias": null,
+        "avatarUrl": "https://c10.patreonusercontent.com/4/patreon-media/p/user/145497012/a379c1da499944999578e5759b5180b1/eyJ3IjoyMDB9/2.png?token-hash=x1V3zyGJC5CBnAdIvK7S5odxWSPFxq3oueiPOjDPsb4%3D",
+        "profileUrl": "https://www.patreon.com/user?u=145497012",
+        "tiers": [
+          "Patreon"
+        ],
+        "lifetimeTotalUsd": 0,
+        "currencyTotals": {
+          "USD": 0
+        },
+        "contributionsCount": 1,
+        "firstContributionAt": "2025-04-21T20:50:50.035+00:00",
+        "lastContributionAt": "2025-04-21T20:50:50.035+00:00",
+        "isActive": false,
+        "periodTotal": 0
+      }
+    ],
+    "rolling12": [
+      {
+        "rank": 1,
+        "id": "MTD24",
+        "displayName": "MTD24",
+        "isAnonymous": false,
+        "anonAlias": null,
+        "avatarUrl": "https://avatars.githubusercontent.com/u/135336913?v=4",
+        "profileUrl": "https://github.com/MTD24",
+        "tiers": [
+          "$100 one time"
+        ],
+        "lifetimeTotalUsd": 100,
+        "currencyTotals": {
+          "USD": 100
+        },
+        "contributionsCount": 1,
+        "firstContributionAt": "2023-06-02T12:29:41Z",
+        "lastContributionAt": "2023-06-02T12:29:41Z",
+        "isActive": false,
+        "periodTotal": 100
+      },
+      {
+        "rank": 2,
+        "id": "Matt",
+        "displayName": "Matt Dallyn",
+        "isAnonymous": false,
+        "anonAlias": null,
+        "avatarUrl": "https://c8.patreon.com/4/200/41748813/M",
+        "profileUrl": "https://www.patreon.com/user?u=41748813",
+        "tiers": [
+          "Patreon"
+        ],
+        "lifetimeTotalUsd": 0,
+        "currencyTotals": {
+          "USD": 0
+        },
+        "contributionsCount": 1,
+        "firstContributionAt": "2023-03-23T14:50:38.784+00:00",
+        "lastContributionAt": "2023-03-23T14:50:38.784+00:00",
+        "isActive": false,
+        "periodTotal": 0
+      },
+      {
+        "rank": 3,
+        "id": "Lights",
+        "displayName": "Lights Out",
+        "isAnonymous": false,
+        "anonAlias": null,
+        "avatarUrl": "https://c8.patreon.com/4/200/71606785/L",
+        "profileUrl": "https://www.patreon.com/LightsOutF1Bets",
+        "tiers": [
+          "Patreon"
+        ],
+        "lifetimeTotalUsd": 0,
+        "currencyTotals": {
+          "USD": 0
+        },
+        "contributionsCount": 1,
+        "firstContributionAt": "2023-03-25T15:07:17.417+00:00",
+        "lastContributionAt": "2023-03-25T15:07:17.417+00:00",
+        "isActive": false,
+        "periodTotal": 0
+      },
+      {
+        "rank": 4,
+        "id": "SportingLife",
+        "displayName": "SportingLife 63.5",
+        "isAnonymous": false,
+        "anonAlias": null,
+        "avatarUrl": "https://c10.patreonusercontent.com/4/patreon-media/p/user/145497012/a379c1da499944999578e5759b5180b1/eyJ3IjoyMDB9/2.png?token-hash=x1V3zyGJC5CBnAdIvK7S5odxWSPFxq3oueiPOjDPsb4%3D",
+        "profileUrl": "https://www.patreon.com/user?u=145497012",
+        "tiers": [
+          "Patreon"
+        ],
+        "lifetimeTotalUsd": 0,
+        "currencyTotals": {
+          "USD": 0
+        },
+        "contributionsCount": 1,
+        "firstContributionAt": "2025-04-21T20:50:50.035+00:00",
+        "lastContributionAt": "2025-04-21T20:50:50.035+00:00",
+        "isActive": false,
+        "periodTotal": 0
+      }
+    ],
+    "monthCurrent": [
+      {
+        "rank": 1,
+        "id": "MTD24",
+        "displayName": "MTD24",
+        "isAnonymous": false,
+        "anonAlias": null,
+        "avatarUrl": "https://avatars.githubusercontent.com/u/135336913?v=4",
+        "profileUrl": "https://github.com/MTD24",
+        "tiers": [
+          "$100 one time"
+        ],
+        "lifetimeTotalUsd": 100,
+        "currencyTotals": {
+          "USD": 100
+        },
+        "contributionsCount": 1,
+        "firstContributionAt": "2023-06-02T12:29:41Z",
+        "lastContributionAt": "2023-06-02T12:29:41Z",
+        "isActive": false,
+        "periodTotal": 100
+      },
+      {
+        "rank": 2,
+        "id": "Matt",
+        "displayName": "Matt Dallyn",
+        "isAnonymous": false,
+        "anonAlias": null,
+        "avatarUrl": "https://c8.patreon.com/4/200/41748813/M",
+        "profileUrl": "https://www.patreon.com/user?u=41748813",
+        "tiers": [
+          "Patreon"
+        ],
+        "lifetimeTotalUsd": 0,
+        "currencyTotals": {
+          "USD": 0
+        },
+        "contributionsCount": 1,
+        "firstContributionAt": "2023-03-23T14:50:38.784+00:00",
+        "lastContributionAt": "2023-03-23T14:50:38.784+00:00",
+        "isActive": false,
+        "periodTotal": 0
+      },
+      {
+        "rank": 3,
+        "id": "Lights",
+        "displayName": "Lights Out",
+        "isAnonymous": false,
+        "anonAlias": null,
+        "avatarUrl": "https://c8.patreon.com/4/200/71606785/L",
+        "profileUrl": "https://www.patreon.com/LightsOutF1Bets",
+        "tiers": [
+          "Patreon"
+        ],
+        "lifetimeTotalUsd": 0,
+        "currencyTotals": {
+          "USD": 0
+        },
+        "contributionsCount": 1,
+        "firstContributionAt": "2023-03-25T15:07:17.417+00:00",
+        "lastContributionAt": "2023-03-25T15:07:17.417+00:00",
+        "isActive": false,
+        "periodTotal": 0
+      },
+      {
+        "rank": 4,
+        "id": "SportingLife",
+        "displayName": "SportingLife 63.5",
+        "isAnonymous": false,
+        "anonAlias": null,
+        "avatarUrl": "https://c10.patreonusercontent.com/4/patreon-media/p/user/145497012/a379c1da499944999578e5759b5180b1/eyJ3IjoyMDB9/2.png?token-hash=x1V3zyGJC5CBnAdIvK7S5odxWSPFxq3oueiPOjDPsb4%3D",
+        "profileUrl": "https://www.patreon.com/user?u=145497012",
+        "tiers": [
+          "Patreon"
+        ],
+        "lifetimeTotalUsd": 0,
+        "currencyTotals": {
+          "USD": 0
+        },
+        "contributionsCount": 1,
+        "firstContributionAt": "2025-04-21T20:50:50.035+00:00",
+        "lastContributionAt": "2025-04-21T20:50:50.035+00:00",
+        "isActive": false,
+        "periodTotal": 0
+      }
+    ]
+  },
+  "totals": {
+    "overallUsd": 100,
+    "activeCount": 0,
+    "pastCount": 4
+  }
+}

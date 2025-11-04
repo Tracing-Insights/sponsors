@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sponsors Leaderboard Embed Example</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+      background-color: #f5f5f5;
+    }
+    
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    
+    .container {
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+    
+    #sponsors-leaderboard table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+    }
+    
+    #sponsors-leaderboard th,
+    #sponsors-leaderboard td {
+      padding: 12px;
+      text-align: left;
+      border-bottom: 1px solid #e0e0e0;
+    }
+    
+    #sponsors-leaderboard th {
+      background-color: #f9f9f9;
+      font-weight: 600;
+      color: #333;
+    }
+    
+    #sponsors-leaderboard tr:hover {
+      background-color: #f9f9f9;
+    }
+    
+    #sponsors-leaderboard a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    
+    #sponsors-leaderboard a:hover {
+      text-decoration: underline;
+    }
+    
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      margin: 20px 0;
+      flex-wrap: wrap;
+    }
+    
+    .stat-card {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+      min-width: 150px;
+      margin: 10px;
+    }
+    
+    .stat-value {
+      font-size: 32px;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+    
+    .stat-label {
+      font-size: 14px;
+      opacity: 0.9;
+    }
+    
+    .loading {
+      text-align: center;
+      padding: 40px;
+      color: #666;
+    }
+    
+    .error {
+      background: #fee;
+      border: 1px solid #fcc;
+      color: #c33;
+      padding: 15px;
+      border-radius: 4px;
+      margin: 20px 0;
+    }
+    
+    .svg-container {
+      text-align: center;
+      margin: 20px 0;
+    }
+    
+    .svg-container img {
+      max-width: 100%;
+      height: auto;
+    }
+    
+    @media (prefers-color-scheme: dark) {
+      body {
+        background-color: #1a1a1a;
+        color: #e0e0e0;
+      }
+      
+      .container {
+        background: #2a2a2a;
+      }
+      
+      #sponsors-leaderboard th {
+        background-color: #333;
+        color: #e0e0e0;
+      }
+      
+      #sponsors-leaderboard tr:hover {
+        background-color: #333;
+      }
+      
+      #sponsors-leaderboard td {
+        color: #e0e0e0;
+        border-bottom-color: #404040;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>🏆 Sponsors Leaderboard</h1>
+  
+  <div class="container">
+    <h2>Method 1: JSON + Custom Rendering</h2>
+    <div id="stats-container" class="loading">Loading...</div>
+    <div id="sponsors-leaderboard" class="loading">Loading leaderboard data...</div>
+  </div>
+  
+  <div class="container">
+    <h2>Method 2: SVG Image Embed</h2>
+    <p>This SVG automatically adapts to dark/light mode:</p>
+    <div class="svg-container">
+      <img src="https://cdn.jsdelivr.net/gh/tracinginsights/sponsors@latest/leaderboard.svg" alt="Sponsors Leaderboard" />
+    </div>
+  </div>
+
+  <script>
+    const CDN_BASE = 'https://cdn.jsdelivr.net/gh/tracinginsights/sponsors@latest';
+    
+    // For cache busting, you can add ?v=<git-sha> to the URL
+    // const gitSha = 'abc1234';
+    // const jsonUrl = `${CDN_BASE}/leaderboard.json?v=${gitSha}`;
+    const jsonUrl = `${CDN_BASE}/leaderboard.json`;
+    
+    fetch(jsonUrl)
+      .then(res => {
+        if (!res.ok) {
+          throw new Error(`HTTP error! status: ${res.status}`);
+        }
+        return res.json();
+      })
+      .then(data => {
+        console.log('Leaderboard data:', data);
+        renderStats(data);
+        renderLeaderboard(data);
+      })
+      .catch(err => {
+        console.error('Failed to load leaderboard:', err);
+        document.getElementById('sponsors-leaderboard').innerHTML = 
+          `<div class="error">Failed to load leaderboard data: ${err.message}</div>`;
+        document.getElementById('stats-container').innerHTML = 
+          `<div class="error">Failed to load stats: ${err.message}</div>`;
+      });
+    
+    function renderStats(data) {
+      const statsHtml = `
+        <div class="stats">
+          <div class="stat-card">
+            <div class="stat-value">$${data.totals.overallUsd.toFixed(0)}</div>
+            <div class="stat-label">Total Contributions</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">${data.totals.activeCount}</div>
+            <div class="stat-label">Active Sponsors</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">${data.totals.pastCount}</div>
+            <div class="stat-label">Past Sponsors</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">${data.leaderboards.overall.length}</div>
+            <div class="stat-label">Total Sponsors</div>
+          </div>
+        </div>
+      `;
+      document.getElementById('stats-container').innerHTML = statsHtml;
+    }
+    
+    function renderLeaderboard(data) {
+      const container = document.getElementById('sponsors-leaderboard');
+      const leaderboard = data.leaderboards.overall;
+      
+      let html = '<table><thead><tr><th>Rank</th><th>Sponsor</th><th>Lifetime Total</th><th>Status</th><th>Contributions</th></tr></thead><tbody>';
+      
+      leaderboard.forEach(sponsor => {
+        const medal = sponsor.rank <= 3 ? ['🥇', '🥈', '🥉'][sponsor.rank - 1] : '';
+        const rank = medal ? `${medal} ${sponsor.rank}` : sponsor.rank;
+        
+        let name = '';
+        if (sponsor.isAnonymous) {
+          name = `🎭 ${sponsor.anonAlias}`;
+        } else if (sponsor.profileUrl) {
+          name = `<a href="${sponsor.profileUrl}" target="_blank" rel="noopener noreferrer">${sponsor.displayName}</a>`;
+        } else {
+          name = sponsor.displayName;
+        }
+        
+        const status = sponsor.isActive ? '✅ Active' : '⏸️ Past';
+        const total = `$${sponsor.lifetimeTotalUsd.toFixed(2)}`;
+        
+        html += `<tr>
+          <td><strong>${rank}</strong></td>
+          <td>${name}</td>
+          <td><strong>${total}</strong></td>
+          <td>${status}</td>
+          <td>${sponsor.contributionsCount}</td>
+        </tr>`;
+      });
+      
+      html += '</tbody></table>';
+      html += `<p style="text-align: center; color: #666; font-size: 14px; margin-top: 20px;">
+        Last updated: ${new Date(data.generatedAt).toLocaleString()}<br>
+        <small>Data version: ${data.gitSha}</small>
+      </p>`;
+      
+      container.innerHTML = html;
+    }
+  </script>
+</body>
+</html>
