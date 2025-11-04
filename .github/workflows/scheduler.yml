@@ -34,12 +34,21 @@ jobs:
           
           
 
+      - name: Generate leaderboard
+        run: npm run leaderboard
+        env:
+          LEADERBOARD_ANON_SALT: ${{ secrets.LEADERBOARD_ANON_SALT }}
+          LEADERBOARD_TOP_N: 50
+
+      - name: Update README
+        run: npm run update-readme
+
       - name: Commit
         uses: EndBug/add-and-commit@v9
         with:
           author_name: GitHub Actions
           author_email: 41898282+github-actions[bot]@users.noreply.github.com
-          message: 'chore: update sponsors.svg [ci skip]'
-          add: "sponsors.*"
+          message: 'chore: update sponsors and leaderboard [ci skip]'
+          add: "sponsors.* leaderboard.* README.md"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
